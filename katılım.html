@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilgisayar Programcılığı Topluluğu - Katılım</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <style>
+        .membership-form {
+            background: var(--bg-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e9ecef;
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        .benefit-card {
+            background: var(--bg-white);
+            padding: 1.5rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .benefit-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .membership-tiers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .tier-card {
+            background: var(--bg-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .tier-card.featured {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .tier-card.featured::before {
+            content: 'EN POPÜLER';
+            position: absolute;
+            top: 10px;
+            right: -30px;
+            background: var(--accent-color);
+            color: white;
+            padding: 0.25rem 2rem;
+            transform: rotate(45deg);
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+        
+        .tier-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .tier-card.featured:hover {
+            transform: scale(1.05) translateY(-5px);
+        }
+        
+        .tier-header {
+            background: var(--primary-color);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .tier-card.featured .tier-header {
+            background: var(--accent-color);
+        }
+        
+        .tier-price {
+            font-size: 2rem;
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+        
+        .tier-content {
+            padding: 1.5rem;
+        }
+        
+        .tier-features {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .tier-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .tier-features li:last-child {
+            border-bottom: none;
+        }
+        
+        .tier-features li::before {
+            content: '✓';
+            color: var(--primary-color);
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">BPT</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">ANASAYFA</a></li>
+                    <li><a href="hakkımızda.html">HAKKIMIZDA</a></li>
+                    <li><a href="etkinlikler.html">ETKİNLİKLER</a></li>
+                    <li><a href="duyurular.html">DUYURULAR</a></li>
+                    <li><a href="galeri.html">GALERİ</a></li>
+                    <li><a href="iletişim.html">İLETİŞİM</a></li>
+                    <li><a href="katılım.html" class="active">KATILIM</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="resim.png" alt="Katılım" class="hero-image">
+            <div class="hero-content fade-in-up">
+                <h1>Topluluğa Katıl</h1>
+                <p>Yazılım ve teknoloji dünyasında siz de yerinizi alın</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Neden BPT?</h2>
+            <div class="grid grid-4">
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">🎓</div>
+                    <h3>Eğitim</h3>
+                    <p>Ücretsiz ve sertifikalı eğitim programları</p>
+                </div>
+                
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>Ağ</h3>
+                    <p>Sektör profesyonelleriyle tanışma fırsatı</p>
+                </div>
+                
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">💼</div>
+                    <h3>Kariyer</h3>
+                    <p>Staj ve iş imkanlarına erişim</p>
+                </div>
+                
+                <div class="benefit-card fade-in-up">
+                    <div class="benefit-icon">🏆</div>
+                    <h3>Projeler</h3>
+                    <p>Gerçek dünya projeleri geliştirme</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Üyelik Seçenekleri</h2>
+            <div class="membership-tiers">
+                <div class="tier-card fade-in-up">
+                    <div class="tier-header">
+                        <h3>Temel Üye</h3>
+                        <div class="tier-price">Ücretsiz</div>
+                        <p>Herkese açık</p>
+                    </div>
+                    <div class="tier-content">
+                        <ul class="tier-features">
+                            <li>Etkinliklere katılım</li>
+                            <li>Haftalık bülten</li>
+                            <li>Temel kaynaklara erişim</li>
+                            <li>Sosyal medya grubu</li>
+                        </ul>
+                        <button class="btn btn-outline" style="width: 100%;">Başvur</button>
+                    </div>
+                </div>
+                
+                <div class="tier-card featured fade-in-up">
+                    <div class="tier-header">
+                        <h3>Aktif Üye</h3>
+                        <div class="tier-price">50₺/Yıl</div>
+                        <p>Öğrenciler için ideal</p>
+                    </div>
+                    <div class="tier-content">
+                        <ul class="tier-features">
+                            <li>Tüm Temel Üye özellikleri</li>
+                            <li>Sertifikalı eğitimler</li>
+                            <li>Proje takımlarına katılım</li>
+                            <li>Mentorluk programı</li>
+                            <li>Özel etkinlikler</li>
+                            <li>İş/staj ilanları</li>
+                        </ul>
+                        <button class="btn" style="width: 100%;">Başvur</button>
+                    </div>
+                </div>
+                
+                <div class="tier-card fade-in-up">
+                    <div class="tier-header">
+                        <h3>Premium Üye</h3>
+                        <div class="tier-price">100₺/Yıl</div>
+                        <p>Profesyoneller için</p>
+                    </div>
+                    <div class="tier-content">
+                        <ul class="tier-features">
+                            <li>Tüm Aktif Üye özellikleri</li>
+                            <li>1'e 1 mentorluk</li>
+                            <li>Kariyer danışmanlığı</li>
+                            <li>Özel proje desteği</li>
+                            <li>Sektör bağlantıları</li>
+                            <li>Özel etkinlik davetleri</li>
+                            <li>CV değerlendirme</li>
+                        </ul>
+                        <button class="btn btn-secondary" style="width: 100%;">Başvur</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Başvuru Formu</h2>
+            <div class="grid grid-2">
+                <div class="membership-form fade-in-up">
+                    <form onsubmit="handleMembershipSubmit(event)">
+                        <div class="form-group">
+                            <label for="fullName">Adınız Soyadınız *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-posta Adresiniz *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Telefon Numaranız *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="university">Üniversite *</label>
+                            <input type="text" id="university" name="university" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="department">Bölüm *</label>
+                            <input type="text" id="department" name="department" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="class">Sınıf *</label>
+                            <select id="class" name="class" required>
+                                <option value="">Seçiniz...</option>
+                                <option value="1">1. Sınıf</option>
+                                <option value="2">2. Sınıf</option>
+                                <option value="3">3. Sınıf</option>
+                                <option value="4">4. Sınıf</option>
+                                <option value="mezun">Mezun</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="membership">Üyelik Tipi *</label>
+                            <select id="membership" name="membership" required>
+                                <option value="">Seçiniz...</option>
+                                <option value="temel">Temel Üye (Ücretsiz)</option>
+                                <option value="aktif">Aktif Üye (50₺/Yıl)</option>
+                                <option value="premium">Premium Üye (100₺/Yıl)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="experience">Teknik Deneyiminiz</label>
+                            <textarea id="experience" name="experience" placeholder="Kullandığınız programlama dilleri, projeleriniz vb."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="motivation">Neden Katılmak İstiyorsunuz? *</label>
+                            <textarea id="motivation" name="motivation" required placeholder="Topluluğa katılma motivasyonunuzu yazın..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Başvuruyu Gönder</button>
+                    </form>
+                </div>
+                
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">Başvuru Süreci</h3>
+                    </div>
+                    <ol>
+                        <li><strong>Başvuru Formunu Doldur:</strong> Yukarıdaki formu eksiksiz doldurun.</li>
+                        <li><strong>Değerlendirme:</strong> Başvurularınız yönetim ekibi tarafından değerlendirilir.</li>
+                        <li><strong>Mülakat:</strong> Aktif ve Premium üyelikler için kısa bir mülakat yapılır.</li>
+                        <li><strong>Sonuç:</strong> 5 iş günü içinde sonuç e-posta ile bildirilir.</li>
+                        <li><strong>Ödeme:</strong> Ücretli üyelikler için ödeme bilgileri gönderilir.</li>
+                        <li><strong>Hoş Geldiniz!</strong> Resmi üyelik kartınız ve kaynaklara erişim sağlanır.</li>
+                    </ol>
+                    
+                    <div class="mt-4">
+                        <h4>Sıkça Sorulan Sorular</h4>
+                        <p><strong>Q: Herkes katılabilir mi?</strong><br>
+                        A: Evet, yazılıma ilgi duyan herkes katılabilir.</p>
+                        
+                        <p><strong>Q: Ücretli üyelik zorunlu mu?</strong><br>
+                        A: Hayır, temel üyelik tamamen ücretsizdir.</p>
+                        
+                        <p><strong>Q: Ne zaman başlayabilirim?</strong><br>
+                        A: Başvurunuz onaylandıktan hemen sonra etkinliklere katılabilirsiniz.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="card fade-in-up text-center">
+                <h2 class="section-title">Hemen Başlayın!</h2>
+                <p>Yazılım ve teknoloji dünyasında kariyerinizi bir üst seviyeye taşımak için doğru yerdesiniz.</p>
+                <div class="d-flex gap-2 justify-center">
+                    <a href="etkinlikler.html" class="btn btn-secondary">Etkinlikler</a>
+                    <a href="iletişim.html" class="btn btn-outline">Sorularınız</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Bilgisayar Programcılığı Topluluğu</h3>
+                <p>Öğrenmeyi, üretmeyi ve paylaşmayı teşvik eden yenilikçi bir topluluk.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="hakkımızda.html">Hakkımızda</a></li>
+                    <li><a href="etkinlikler.html">Etkinlikler</a></li>
+                    <li><a href="katılım.html">Katılım</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><a href="iletişim.html">Bize Ulaşın</a></li>
+                    <li><a href="mailto:bilgisayar@universite.edu.tr">bilgisayar@universite.edu.tr</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bilgisayar Programcılığı Topluluğu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleMembershipSubmit(event) {
+            event.preventDefault();
+            
+            // Form verilerini al
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            // Basit bir başarı mesajı göster
+            alert('Başvurunuz başarıyla alındı! 5 iş günü içinde size dönüş yapacağız.');
+            
+            // Formu temizle
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>

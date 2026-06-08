@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilgisayar Programcılığı Topluluğu - Etkinlikler</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">BPT</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">ANASAYFA</a></li>
+                    <li><a href="hakkımızda.html">HAKKIMIZDA</a></li>
+                    <li><a href="etkinlikler.html" class="active">ETKİNLİKLER</a></li>
+                    <li><a href="duyurular.html">DUYURULAR</a></li>
+                    <li><a href="galeri.html">GALERİ</a></li>
+                    <li><a href="iletişim.html">İLETİŞİM</a></li>
+                    <li><a href="katılım.html">KATILIM</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="Teknoloji ve yazılım dünyası.png" alt="Teknoloji ve Yazılım" class="hero-image">
+            <div class="hero-content fade-in-up">
+                <h1>Etkinlikler</h1>
+                <p>Yazılım ve teknoloji dünyasında sizi bir adım öne taşıyacak etkinliklerimiz</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="d-flex gap-2 justify-center mb-4">
+                <button class="btn" onclick="showUpcoming()">Yaklaşan Etkinlikler</button>
+                <button class="btn btn-outline" onclick="showPast()">Geçmiş Etkinlikler</button>
+            </div>
+        </section>
+
+        <section class="container" id="upcoming-events">
+            <h2 class="section-title">Haftalık Etkinlik Programı</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Saat</th>
+                            <th>Pazartesi</th>
+                            <th>Salı</th>
+                            <th>Çarşamba</th>
+                            <th>Perşembe</th>
+                            <th>Cuma</th>
+                            <th>Konuşmacı</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>10:00</strong></td>
+                            <td>Mobil Uygulama Geliştirme</td>
+                            <td>Veritabanı Tasarımı</td>
+                            <td>Algoritma ve Veri Yapıları</td>
+                            <td>React ile Modern Frontend</td>
+                            <td>DevOps ve CI/CD</td>
+                            <td>Mehmet Öztürk</td>
+                        </tr>
+                        <tr>
+                            <td><strong>12:00</strong></td>
+                            <td>Java ile Enterprise Uygulamalar</td>
+                            <td>API Geliştirme</td>
+                            <td>Bulut Bilişim</td>
+                            <td>UI/UX Tasarım Prensipleri</td>
+                            <td>Test Otomasyonu</td>
+                            <td>Ayşe Kaya</td>
+                        </tr>
+                        <tr>
+                            <td><strong>14:00</strong></td>
+                            <td>Blockchain Teknolojileri</td>
+                            <td>Game Development</td>
+                            <td>Cyber Security</td>
+                            <td>Microservices Architecture</td>
+                            <td>Big Data Analytics</td>
+                            <td>Mustafa Demir</td>
+                        </tr>
+                        <tr>
+                            <td><strong>16:00</strong></td>
+                            <td>Machine Learning</td>
+                            <td>IoT Sistemleri</td>
+                            <td>Agile Project Management</td>
+                            <td>Performance Optimization</td>
+                            <td>Software Architecture</td>
+                            <td>Zeynep Yıldız</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Öne Çıkan Etkinlikler</h2>
+            <div class="grid grid-3">
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">📱 Mobil Uygulama Geliştirme</h3>
+                    </div>
+                    <p><strong>Tarih:</strong> Her Pazartesi</p>
+                    <p><strong>Saat:</strong> 10:00 - 16:00 (4 Seans)</p>
+                    <p><strong>Konuşmacı:</strong> Mehmet Öztürk</p>
+                    <p>Flutter ve React Native ile çapraz platform mobil uygulamalar geliştirin. 10:00, 12:00, 14:00 ve 16:00 seansları.</p>
+                    <a href="katılım.html" class="btn btn-secondary">Kayıt Ol</a>
+                </div>
+                
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">🗄️ Veritabanı Tasarımı</h3>
+                    </div>
+                    <p><strong>Tarih:</strong> Her Salı</p>
+                    <p><strong>Saat:</strong> 10:00 - 16:00 (4 Seans)</p>
+                    <p><strong>Konuşmacı:</strong> Ayşe Kaya</p>
+                    <p>SQL ve NoSQL veritabanları, optimizasyon teknikleri ve modern veri yönetimi stratejileri. 10:00, 12:00, 14:00 ve 16:00 seansları.</p>
+                    <a href="katılım.html" class="btn btn-secondary">Kayıt Ol</a>
+                </div>
+                
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">☁️ Bulut Bilişim</h3>
+                    </div>
+                    <p><strong>Tarih:</strong> Her Çarşamba</p>
+                    <p><strong>Saat:</strong> 10:00 - 16:00 (4 Seans)</p>
+                    <p><strong>Konuşmacı:</strong> Mustafa Demir</p>
+                    <p>AWS, Azure ve Google Cloud platformlarında bulut uygulamaları geliştirme ve dağıtım stratejileri. 10:00, 12:00, 14:00 ve 16:00 seansları.</p>
+                    <a href="katılım.html" class="btn btn-secondary">Kayıt Ol</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Özel Etkinlikler</h2>
+            <div class="grid grid-2">
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">🏆 Hackathon 2024</h3>
+                    </div>
+                    <p><strong>Tarih:</strong> 15-17 Mart 2024</p>
+                    <p><strong>Yer:</strong> Teknoloji Fakültesi</p>
+                    <p>48 saat süren yoğun bir yazılım maratonu! Ekipler halinde proje geliştirme ve yarışma.</p>
+                    <div class="d-flex gap-2">
+                        <a href="katılım.html" class="btn">Ekip Kaydı</a>
+                        <a href="#" class="btn btn-outline">Detaylar</a>
+                    </div>
+                </div>
+                
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">💼 Sektör Söyleşileri</h3>
+                    </div>
+                    <p><strong>Tarih:</strong> Her ayın son Cuma</p>
+                    <p><strong>Yer:</strong> Konferans Salonu</p>
+                    <p>Teknoloji sektöründen profesyonellerle kariyer ve teknoloji üzerine söyleşiler.</p>
+                    <div class="d-flex gap-2">
+                        <a href="katılım.html" class="btn">Katılım</a>
+                        <a href="#" class="btn btn-outline">Konuşmacılar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="past-events" style="display: none;">
+            <h2 class="section-title">Geçmiş Etkinlikler</h2>
+            <div class="grid grid-2">
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">React Bootcamp</h3>
+                    </div>
+                    <p><strong>Tarih:</strong> 1-5 Şubat 2024</p>
+                    <p>Modern React geliştirme ve proje oluşturma kampı.</p>
+                </div>
+                
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">Veritabanı Tasarımı</h3>
+                    </div>
+                    <p><strong>Tarih:</strong> 15-20 Ocak 2024</p>
+                    <p>SQL ve NoSQL veritabanları ile uygulama geliştirme.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Bilgisayar Programcılığı Topluluğu</h3>
+                <p>Öğrenmeyi, üretmeyi ve paylaşmayı teşvik eden yenilikçi bir topluluk.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="hakkımızda.html">Hakkımızda</a></li>
+                    <li><a href="etkinlikler.html">Etkinlikler</a></li>
+                    <li><a href="katılım.html">Katılım</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><a href="iletişim.html">Bize Ulaşın</a></li>
+                    <li><a href="mailto:bilgisayar@universite.edu.tr">bilgisayar@universite.edu.tr</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bilgisayar Programcılığı Topluluğu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script>
+        function showUpcoming() {
+            document.getElementById('upcoming-events').style.display = 'block';
+            document.getElementById('past-events').style.display = 'none';
+        }
+        
+        function showPast() {
+            document.getElementById('upcoming-events').style.display = 'none';
+            document.getElementById('past-events').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilgisayar Programcılığı Topluluğu - Galeri</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-xl);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+            padding: 1.5rem 1rem 1rem;
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        .project-card {
+            background: var(--bg-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .project-image {
+            width: 100%;
+            height: 200px;
+            background: var(--bg-gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+        }
+        
+        .project-content {
+            padding: 1.5rem;
+        }
+        
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        
+        .tech-tag {
+            background: var(--primary-color);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">BPT</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">ANASAYFA</a></li>
+                    <li><a href="hakkımızda.html">HAKKIMIZDA</a></li>
+                    <li><a href="etkinlikler.html">ETKİNLİKLER</a></li>
+                    <li><a href="duyurular.html">DUYURULAR</a></li>
+                    <li><a href="galeri.html" class="active">GALERİ</a></li>
+                    <li><a href="iletişim.html">İLETİŞİM</a></li>
+                    <li><a href="katılım.html">KATILIM</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="Gemini_Generated_Image_yjbm8cyjbm8cyjbm.png" alt="Galeri" class="hero-image">
+            <div class="hero-content fade-in-up">
+                <h1>Galeri</h1>
+                <p>Etkinliklerimizden, projelerimizden ve topluluk anılarımızdan görseller</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Etkinlik Fotoğrafları</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in-up">
+                    <img src="Teknoloji ve yazılım dünyası.png" alt="Hackathon 2024">
+                    <div class="gallery-overlay">
+                        <h3>Hackathon 2024</h3>
+                        <p>48 saatlik yoğun yazılım maratonu</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in-up">
+                    <img src="Futuristik yazılım dünyası.png" alt="Web Geliştirme Atölyesi">
+                    <div class="gallery-overlay">
+                        <h3>Web Geliştirme Atölyesi</h3>
+                        <p>Modern web teknolojileri eğitimi</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in-up">
+                    <img src="resim.png" alt="Proje Sunumları">
+                    <div class="gallery-overlay">
+                        <h3>Proje Sunumları</h3>
+                        <p>Öğrenci projelerinin tanıtımı</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in-up">
+                    <img src="Gemini_Generated_Image_yjbm8cyjbm8cyjbm.png" alt="Sektör Söyleşisi">
+                    <div class="gallery-overlay">
+                        <h3>Sektör Söyleşisi</h3>
+                        <p>Teknoloji liderleri ile buluşma</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in-up">
+                    <img src="Teknoloji ve yazılım dünyası.png" alt="Python Eğitimi">
+                    <div class="gallery-overlay">
+                        <h3>Python Eğitimi</h3>
+                        <p>Veri analizi ve programlama</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fade-in-up">
+                    <img src="Futuristik yazılım dünyası.png" alt="Mezuniyet Töreni">
+                    <div class="gallery-overlay">
+                        <h3>Mezuniyet Töreni</h3>
+                        <p>Sertifika töreni ve kutlama</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Öne Çıkan Projeler</h2>
+            <div class="grid grid-3">
+                <div class="project-card fade-in-up">
+                    <div class="project-image">🏥</div>
+                    <div class="project-content">
+                        <h3>E-Health Platform</h3>
+                        <p>Hastane yönetim sistemi ve hasta takip uygulaması. Hackathon 2024 birincisi.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in-up">
+                    <div class="project-image">🎓</div>
+                    <div class="project-content">
+                        <h3>Smart Campus</h3>
+                        <p>Kampüs içi navigasyon ve hizmetler mobil uygulaması.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Google Maps</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in-up">
+                    <div class="project-image">💻</div>
+                    <div class="project-content">
+                        <h3>CodeMaster</h3>
+                        <p>Online kodlama platformu ve alıştırma sistemi.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in-up">
+                    <div class="project-image">🤖</div>
+                    <div class="project-content">
+                        <h3>AI Assistant</h3>
+                        <p>Yapay zeka destekli kişisel asistan uygulaması.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">NLP</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in-up">
+                    <div class="project-image">📊</div>
+                    <div class="project-content">
+                        <h3>Data Analytics</h3>
+                        <p>İş zekası ve veri görselleştirme platformu.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Power BI</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in-up">
+                    <div class="project-image">🛒</div>
+                    <div class="project-content">
+                        <h3>E-Commerce</h3>
+                        <p>Modern e-ticaret platformu ve yönetim paneli.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Video Galeri</h2>
+            <div class="grid grid-2">
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">🎥 Hackathon 2024 Özeti</h3>
+                    </div>
+                    <p>48 saatlik maratonun en anlamlı anları ve kazanan projeler.</p>
+                    <div style="background: var(--bg-light); padding: 2rem; text-align: center; border-radius: var(--border-radius);">
+                        <div style="font-size: 3rem;">▶️</div>
+                        <p>Video Oynatıcı</p>
+                    </div>
+                    <a href="#" class="btn btn-secondary mt-2">İzle</a>
+                </div>
+                
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">🎓 Mezuniyet Töreni 2024</h3>
+                    </div>
+                    <p>Sertifika alan öğrencilerimizin mutluluk anları.</p>
+                    <div style="background: var(--bg-light); padding: 2rem; text-align: center; border-radius: var(--border-radius);">
+                        <div style="font-size: 3rem;">▶️</div>
+                        <p>Video Oynatıcı</p>
+                    </div>
+                    <a href="#" class="btn btn-secondary mt-2">İzle</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="card fade-in-up text-center">
+                <h2 class="section-title">Daha Fazlası İçin</h2>
+                <p>Tüm fotoğraflarımız ve videolarımız için sosyal medya hesaplarımızı takip edin.</p>
+                <div class="d-flex gap-2 justify-center">
+                    <a href="#" class="btn btn-secondary">Instagram</a>
+                    <a href="#" class="btn btn-secondary">YouTube</a>
+                    <a href="#" class="btn btn-secondary">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Bilgisayar Programcılığı Topluluğu</h3>
+                <p>Öğrenmeyi, üretmeyi ve paylaşmayı teşvik eden yenilikçi bir topluluk.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="hakkımızda.html">Hakkımızda</a></li>
+                    <li><a href="etkinlikler.html">Etkinlikler</a></li>
+                    <li><a href="katılım.html">Katılım</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><a href="iletişim.html">Bize Ulaşın</a></li>
+                    <li><a href="mailto:bilgisayar@universite.edu.tr">bilgisayar@universite.edu.tr</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bilgisayar Programcılığı Topluluğu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilgisayar Programcılığı Topluluğu - İletişim</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <style>
+        .contact-form {
+            background: var(--bg-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #e9ecef;
+            border-radius: var(--border-radius);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .contact-info-card {
+            background: var(--bg-white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .contact-info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .contact-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .social-link:hover {
+            background: var(--primary-dark);
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">BPT</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">ANASAYFA</a></li>
+                    <li><a href="hakkımızda.html">HAKKIMIZDA</a></li>
+                    <li><a href="etkinlikler.html">ETKİNLİKLER</a></li>
+                    <li><a href="duyurular.html">DUYURULAR</a></li>
+                    <li><a href="galeri.html">GALERİ</a></li>
+                    <li><a href="iletişim.html" class="active">İLETİŞİM</a></li>
+                    <li><a href="katılım.html">KATILIM</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="Teknoloji ve yazılım dünyası.png" alt="İletişim" class="hero-image">
+            <div class="hero-content fade-in-up">
+                <h1>İletişim</h1>
+                <p>Bizimle iletişime geçin ve topluluğumuza katılın</p>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">İletişim Bilgileri</h2>
+            <div class="grid grid-3">
+                <div class="contact-info-card fade-in-up">
+                    <div class="contact-icon">📍</div>
+                    <h3>Adres</h3>
+                    <p>Teknoloji Fakültesi<br>
+                    Bilgisayar Mühendisliği Bölümü<br>
+                    Üniversite Kampüsü<br>
+                    34000, İstanbul</p>
+                </div>
+                
+                <div class="contact-info-card fade-in-up">
+                    <div class="contact-icon">📧</div>
+                    <h3>E-posta</h3>
+                    <p><strong>Genel:</strong><br>
+                    <a href="mailto:bilgisayar@universite.edu.tr">bilgisayar@universite.edu.tr</a><br><br>
+                    <strong>Topluluk:</strong><br>
+                    <a href="mailto:topluluk@universite.edu.tr">topluluk@universite.edu.tr</a></p>
+                </div>
+                
+                <div class="contact-info-card fade-in-up">
+                    <div class="contact-icon">📞</div>
+                    <h3>Telefon</h3>
+                    <p><strong>Ofis:</strong><br>
+                    +90 212 123 45 67<br><br>
+                    <strong>WhatsApp:</strong><br>
+                    +90 555 123 45 67</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Bize Mesaj Gönderin</h2>
+            <div class="grid grid-2">
+                <div class="contact-form fade-in-up">
+                    <form onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Adınız Soyadınız *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-posta Adresiniz *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Konu *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Seçiniz...</option>
+                                <option value="katılım">Topluluğa Katılım</option>
+                                <option value="etkinlik">Etkinlik Hakkında</option>
+                                <option value="is-birligi">İş Birliği Teklifi</option>
+                                <option value="soru">Genel Soru</option>
+                                <option value="diger">Diğer</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mesajınız *</label>
+                            <textarea id="message" name="message" required placeholder="Mesajınızı buraya yazın..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Mesaj Gönder</button>
+                    </form>
+                </div>
+                
+                <div class="card fade-in-up">
+                    <div class="card-header">
+                        <h3 class="card-title">Çalışma Saatleri</h3>
+                    </div>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Gün</th>
+                                    <th>Saat</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Pazartesi - Cuma</td>
+                                    <td>09:00 - 18:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Cumartesi</td>
+                                    <td>10:00 - 16:00</td>
+                                </tr>
+                                <tr>
+                                    <td>Pazar</td>
+                                    <td>Kapalı</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h4>Topluluk Toplantıları</h4>
+                        <p>Her hafta Çarşamba günleri saat 14:00'te topluluk toplantılarımız düzenlenmektedir. Katılım herkese açıktır.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="section-title">Yönetim Ekibi</h2>
+            <div class="grid grid-4">
+                <div class="card fade-in-up text-center">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">👨‍💼</div>
+                    <h3>Ahmet Yılmaz</h3>
+                    <p><strong>Topluluk Başkanı</strong></p>
+                    <p><a href="mailto:ahmet@universite.edu.tr">ahmet@universite.edu.tr</a></p>
+                </div>
+                
+                <div class="card fade-in-up text-center">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">👩‍💻</div>
+                    <h3>Ayşe Demir</h3>
+                    <p><strong>Etkinlik Koordinatörü</strong></p>
+                    <p><a href="mailto:ayse@universite.edu.tr">ayse@universite.edu.tr</a></p>
+                </div>
+                
+                <div class="card fade-in-up text-center">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">👨‍🎓</div>
+                    <h3>Mehmet Kaya</h3>
+                    <p><strong>Eğitim Sorumlusu</strong></p>
+                    <p><a href="mailto:mehmet@universite.edu.tr">mehmet@universite.edu.tr</a></p>
+                </div>
+                
+                <div class="card fade-in-up text-center">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">👩‍🔬</div>
+                    <h3>Zeynep Öztürk</h3>
+                    <p><strong>Proje Yöneticisi</strong></p>
+                    <p><a href="mailto:zeynep@universite.edu.tr">zeynep@universite.edu.tr</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="card fade-in-up text-center">
+                <h2 class="section-title">Sosyal Medya</h2>
+                <p>Bizi sosyal medya hesaplarımızdan takip ederek en güncel haberlerden haberdar olabilirsiniz.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" title="Instagram">
+                        <span style="font-size: 1.5rem;">📷</span>
+                    </a>
+                    <a href="#" class="social-link" title="Twitter">
+                        <span style="font-size: 1.5rem;">🐦</span>
+                    </a>
+                    <a href="#" class="social-link" title="LinkedIn">
+                        <span style="font-size: 1.5rem;">💼</span>
+                    </a>
+                    <a href="#" class="social-link" title="YouTube">
+                        <span style="font-size: 1.5rem;">📺</span>
+                    </a>
+                    <a href="#" class="social-link" title="GitHub">
+                        <span style="font-size: 1.5rem;">💻</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Bilgisayar Programcılığı Topluluğu</h3>
+                <p>Öğrenmeyi, üretmeyi ve paylaşmayı teşvik eden yenilikçi bir topluluk.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Linkler</h3>
+                <ul>
+                    <li><a href="hakkımızda.html">Hakkımızda</a></li>
+                    <li><a href="etkinlikler.html">Etkinlikler</a></li>
+                    <li><a href="katılım.html">Katılım</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <ul>
+                    <li><a href="iletişim.html">Bize Ulaşın</a></li>
+                    <li><a href="mailto:bilgisayar@universite.edu.tr">bilgisayar@universite.edu.tr</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bilgisayar Programcılığı Topluluğu. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Form verilerini al
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            // Basit bir başarı mesajı göster
+            alert('Mesajınız başarıyla gönderildi! En kısa sürede size dönüş yapacağız.');
+            
+            // Formu temizle
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
